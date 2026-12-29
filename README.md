@@ -20,10 +20,10 @@ The goal is to help AWS learners organize their practical learning journey while
 
 ### 📊 Learning Progress Dashboard
 
-    Track completed AWS exercises.
-    View overall completion percentage.
-    Monitor progress across different AWS services.
-    Reset learning progress when needed.
+    - Track completed AWS exercises.
+    - View overall completion percentage.
+    - Monitor progress across different AWS services.
+    - Reset learning progress when needed.
 
 ### 🧪 AWS Hands-on Exercises
 
