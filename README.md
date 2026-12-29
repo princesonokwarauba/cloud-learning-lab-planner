@@ -4,26 +4,28 @@ A practical AWS learning companion for organizing hands-on exercises, tracking p
 
 Built with React and Vite, and deployed using AWS Amplify Hosting.
 
-🌍 Live Application
+## 🌍 Live Application
 
 https://cloud-learning-lab-planner.amplify.app/
 
-📖 About the Project
+## 📖 About the Project
 
 Learning AWS involves more than understanding cloud concepts. Hands-on practice is essential, but keeping track of completed exercises, remembering important concepts, and cleaning up resources afterward can become challenging.
 
 I developed Cloud Learning Lab Planner as part of the AWS Amplify Hackathon to bring these activities together in one simple application.
 
 The goal is to help AWS learners organize their practical learning journey while encouraging good habits around security, progress tracking, and cloud cost awareness.
-✨ Features
-📊 Learning Progress Dashboard
+
+## ✨ Features
+
+### 📊 Learning Progress Dashboard
 
     Track completed AWS exercises.
     View overall completion percentage.
     Monitor progress across different AWS services.
     Reset learning progress when needed.
 
-🧪 AWS Hands-on Exercises
+### 🧪 AWS Hands-on Exercises
 
 The application includes eight exercises across four AWS services:
 
