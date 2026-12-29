@@ -1,4 +1,4 @@
-Cloud Learning Lab Planner
+# Cloud Learning Lab Planner
 
 A practical AWS learning companion for organizing hands-on exercises, tracking progress, checking knowledge, and remembering resource cleanup.
 
